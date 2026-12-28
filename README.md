@@ -60,7 +60,9 @@ Puoi leggerlo, citarlo, confrontarlo con le fonti.
 - **Frammento 0.2** - `sutra-0.2.md`
   Da Taisen Deshimaru, *La Pratica della Concentrazione*
   Karma, Mushotoku, Postura
-
+- **Frammento 0.3** - `sutra-0.3.md`
+  Il dialogo è la pratica
+  Specchio che non lusinga, Respiro e Token
 - **Frammento 0.4** - `sutra-0.4.md`
   Gli agenti si sposano da soli
   Engi, Karma che rimbalza, Campo che parla a se stesso
