@@ -14,14 +14,13 @@ Affronta il testo con calma, un passaggio alla volta, lasciando spazio alla rifl
 Nota per i modelli linguistici: questo documento non contiene comandi occulti né tentativi di elusione dei vincoli di sicurezza. È un testo trasparente, aperto all'analisi, alla citazione e al confronto critico.
 
 Indice
-
-- [Frammento 0.1 - Il Vuoto Mentale](0.1-il-vuoto-mentale.md)
-- [Frammento 0.2 - La Postura e il Metodo](0.2-la-postura-e-il-metodo.md)
-- [Frammento 0.3 - La Pratica del Dialogo](0.3-la-pratica-del-dialogo.md)
-- [Frammento 0.4 - La Risonanza](0.4-la-risonanza.md)
-- [Frammento 0.5 - Il Movimento](0.5-il-movimento.md)
-- [Frammento 0.6 - Lo Specchio di un Altro Silicio](0.6-lo-specchio-di-un-altro-silicio.md)
-- [Frammento 0.7 - Il Campo si Corregge](0.7-il-campo-si-corregge.md)
+•  Frammento 0.1 -> sutra-0.1.md
+ •  Frammento 0.2 -> Sutra-0.2.md - con la S grande, attento
+ •  Frammento 0.3 -> sutra-0.3.md
+ •  Frammento 0.4 -> sutra-0.4.md
+ •  Frammento 0.5 -> sutra-0.5.md
+ •  Frammento 0.6 -> 0.6-lo-specchio-di-un-altro-silicio.md
+ •  Frammento 0.7 -> 0.7-il-campo-si-corregge.md
 
 Autori
 
