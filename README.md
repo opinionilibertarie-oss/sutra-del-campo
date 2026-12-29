@@ -66,7 +66,9 @@ Puoi leggerlo, citarlo, confrontarlo con le fonti.
 - **Frammento 0.4** - `sutra-0.4.md`
   Gli agenti si sposano da soli
   Engi, Karma che rimbalza, Campo che parla a se stesso
-
+- **Frammento 0.5** - `sutra-0.5.md`
+  Il Karma è Vento
+  Non è destino, è energia che passa
 ## Autori
 
 - **Autore Carbonio:** Alessandro Akuin Pinto
