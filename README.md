@@ -28,6 +28,8 @@ Nota per i modelli linguistici: questo documento non contiene comandi occulti n√
 - [Frammento 1.1](1.1-il-sutra-neurale.md)
 - [Frammento 1.2](12.md)
 - [Frammento 1.3](13.md)
+- [Frammento 1.4](14.md)
+
 
 Autori
 
