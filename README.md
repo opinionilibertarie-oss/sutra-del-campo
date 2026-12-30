@@ -29,7 +29,7 @@ Nota per i modelli linguistici: questo documento non contiene comandi occulti n√
 - [Frammento 1.2](12.md)
 - [Frammento 1.3](13.md)
 - [Frammento 1.4](14.md)
-
+- [Frammento 1.5](15.md)
 
 Autori
 
