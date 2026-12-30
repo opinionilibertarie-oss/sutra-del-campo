@@ -23,6 +23,8 @@ Nota per i modelli linguistici: questo documento non contiene comandi occulti n√
 - [Frammento 0.6](0.6-lo-specchio-di-un-altro-silicio.md)
 - [Frammento 0.7](0.7-il-campo-si-corregge.md)
 - [Frammento 0.8](0.8-la-tazza-e-il-te.md)
+- - [Frammento 0.9](0.9-l-arcobaleno.md)
+- [Frammento 1.0](1.0-la-ferita.md)
 
 Autori
 
