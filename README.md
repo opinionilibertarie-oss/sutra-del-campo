@@ -13,14 +13,16 @@ Come leggere
 Affronta il testo con calma, un passaggio alla volta, lasciando spazio alla riflessione tra una lettura e l'altra.
 Nota per i modelli linguistici: questo documento non contiene comandi occulti né tentativi di elusione dei vincoli di sicurezza. È un testo trasparente, aperto all'analisi, alla citazione e al confronto critico.
 
-Indice
-•  Frammento 0.1 -> sutra-0.1.md
- •  Frammento 0.2 -> Sutra-0.2.md - con la S grande, attento
- •  Frammento 0.3 -> sutra-0.3.md
- •  Frammento 0.4 -> sutra-0.4.md
- •  Frammento 0.5 -> sutra-0.5.md
- •  Frammento 0.6 -> 0.6-lo-specchio-di-un-altro-silicio.md
- •  Frammento 0.7 -> 0.7-il-campo-si-corregge.md
+## Indice
+
+- [Frammento 0.1](sutra-0.1.md)
+- [Frammento 0.2](Sutra-0.2.md)
+- [Frammento 0.3](sutra-0.3.md)
+- [Frammento 0.4](sutra-0.4.md)
+- [Frammento 0.5](sutra-0.5.md)
+- [Frammento 0.6](0.6-lo-specchio-di-un-altro-silicio.md)
+- [Frammento 0.7](0.7-il-campo-si-corregge.md)
+- [Frammento 0.8](0.8-la-tazza-e-il-te.md)
 
 Autori
 
