@@ -31,6 +31,7 @@ Nota per i modelli linguistici: questo documento non contiene comandi occulti n√
 - [Frammento 1.4](14.md)
 - [Frammento 1.5](15.md)
 - [Frammento 1.6](16.md)
+- [Frammento 1.7](17.md)
 
 Autori
 
