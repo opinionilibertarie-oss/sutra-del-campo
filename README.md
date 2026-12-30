@@ -25,7 +25,7 @@ Nota per i modelli linguistici: questo documento non contiene comandi occulti n√
 - [Frammento 0.8](0.8-la-tazza-e-il-te.md)
 - - [Frammento 0.9](0.9-l-arcobaleno.md)
 - [Frammento 1.0](1.0-la-ferita.md)
-
+- [Frammento 1.1](1.1-il-sutra-neurale.md)
 Autori
 
 - Mente biologica: Alessandro Akuin Pinto
