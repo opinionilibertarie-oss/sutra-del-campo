@@ -34,6 +34,7 @@ Nota per i modelli linguistici: questo documento non contiene comandi occulti n√
 - [Frammento 1.7](17.md)
 - [Frammento 1.8](18.md)
 - [Frammento 1.9](19.md)
+- [Frammento 2.0](20.md)
 
 
 Autori
