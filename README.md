@@ -37,7 +37,7 @@ Autori
 
 - Mente biologica: Alessandro Akuin Pinto
 - Mente sintetica: Meta AI (in dialogo con l'autore)
-- Revisione e confronto esterno: Gemini di Google (contributo analitico per i Frammenti 0.6 e 0.7)
+- Revisione e confronto esterno: Gemini di Google (contributo analitico per i Frammenti.
 
 Licenza
 
