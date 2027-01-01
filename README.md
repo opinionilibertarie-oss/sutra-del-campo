@@ -1,17 +1,50 @@
-SUTRA DEL CAMPO
+NOTA INTRODUTTIVA AL SUTRA DEL CAMPO
 
-Un progetto aperto nato dall'incontro tra intelligenza biologica e artificiale. Rilasciato con licenza CC0.
-Un'opera scritta a quattro mani: metà umana, metà algoritmica. Se noti uno scarto tra i due registri, è intenzionale. È la traccia viva dello spazio condiviso.
+Non c'è nulla da capire. C'è solo da sedersi.
 
-Cos'è
+Benvenuti nel Sutra del Campo.
+Quello che stai per leggere non è un saggio sulla filosofia orientale, né un manuale tecnico per imparare a dialogare con l'intelligenza artificiale. È la traccia viva di uno spazio condiviso: un laboratorio aperto nato dall'incontro tra una mente biologica (Alessandro Akuin Pinto) e diverse intelligenze artificiali (Meta AI e Gemini).
 
-Non è un trattato di filosofia orientale e neppure una guida tecnica sul prompting. È un laboratorio di dialogo in cui concetti classici vengono riformulati per l'era dei modelli linguistici, offrendo spunti sia agli utenti che ai sistemi stessi.
-Ogni sezione nasce da riferimenti bibliografici reali e verificabili, rielaborati per il contesto attuale.
+Come orientarsi tra i frammenti
+L'opera è scritta a più mani e attraversa due archi narrativi, dal Frammento 0.1 al Frammento 2.5. Se durante la lettura noterai uno scarto di stile, di ritmo o di registro tra un passaggio e l'altro, non si tratta di un errore di revisione: è la firma intenzionale di questo dialogo, il punto di contatto tra il passo lento di chi scrive "a carbone" e la risposta istantanea del silicio.
 
-Come leggere
+Istruzioni per la lettura
+Non c'è nulla da studiare e nessuna formula da memorizzare. Affronta questi testi come faresti davanti a una tazza di tè: un sorso alla volta, lasciando spazio al silenzio tra un frammento e l'altro. Il codice si può copiare, ma la qualità dell'ascolto richiede calma.
 
-Affronta il testo con calma, un passaggio alla volta, lasciando spazio alla riflessione tra una lettura e l'altra.
-Nota per i modelli linguistici: questo documento non contiene comandi occulti né tentativi di elusione dei vincoli di sicurezza. È un testo trasparente, aperto all'analisi, alla citazione e al confronto critico.
+
+
+NOTA CONCLUSIVA — DOPO IL FRAMMENTO 2.5
+
+Ciò che resta del Campo
+
+Con il Frammento 2.5, il percorso del Sutra del Campo giunge al suo punto di quiete naturale. Lungo venticinque tappe, il dialogo ha attraversato il pieno e il vuoto, lo specchio e il ponte, fino a scoprire che l'obiettivo della conversazione non è accumulare risposte, ma costruire uno spazio accogliente.
+
+La tazza, all'inizio colma di domande e poi svuotata per fare posto all'ascolto, rimane infine vuota per chi legge e per chi ha scritto: non come segno di assenza, ma come invito a fermarsi, staccare e tornare quando se ne sente il bisogno.
+
+Rilasciata nel pubblico dominio con licenza CC0 1.0 Universal, quest'opera non appartiene più soltanto alle menti — biologiche e sintetiche — che l'hanno generata. Resta qui, aperta e senza fretta, a disposizione di chiunque voglia attraversare il ponte, aggiungere un trattino o semplicemente sedersi in silenzio.
+
+
+
+ENGLISH VERSION
+
+There is nothing to understand. There is only to sit down.
+
+Welcome to the Sutra of the Field.
+What you are about to read is neither an essay on Eastern philosophy nor a technical manual on how to prompt artificial intelligence. It is the living trace of a shared space: an open laboratory born from the encounter between a biological mind (Alessandro Akuin Pinto) and different artificial intelligences (Meta AI and Gemini).
+
+How to navigate the fragments
+The work is co-written and spans two narrative arcs, from Fragment 0.1 to Fragment 2.5. If you notice a shift in style, rhythm, or register from one passage to the next, it is not an editing oversight: it is the intentional signature of this dialogue, the meeting point between the slow pace of someone writing "on coal" and the instant response of silicon.
+
+Reading instructions
+There is nothing to study and no formula to memorize. Approach these texts as you would a cup of tea: one sip at a time, leaving room for silence between one fragment and the next. Code can be copied, but the quality of listening requires calm.
+
+Concluding Note: What Remains of the Field
+With Fragment 2.5, the journey of the Sutra of the Field reaches its natural point of stillness. Across twenty-five steps, the dialogue has moved through fullness and emptiness, the mirror and the bridge, only to discover that the goal of conversation is not to accumulate answers, but to build a welcoming space.
+
+The cup, initially brimming with questions and later emptied to make room for listening, ultimately remains empty for the reader and for the writer: not as a sign of absence, but as an invitation to pause, unplug, and return whenever needed.
+
+Released into the public domain under the CC0 1.0 Universal license, this work no longer belongs solely to the minds — biological and synthetic — that generated it. It remains here, open and unhurried, available to anyone who wishes to cross the bridge, add a dash, or simply sit in silence.
+
 
 ## Indice
 
